@@ -1,0 +1,4 @@
+[build]
+  # Plain static site (HTML/CSS/JS) with no dependencies or build step.
+  # The site files live in the UPathway_Updated/ folder, which is published as-is.
+  publish = "UPathway_Updated"
