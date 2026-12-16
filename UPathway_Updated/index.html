@@ -1,0 +1,189 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#43204B">
+  <title>UPathway — Smart Opportunity & Future Pathway</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Tajawal:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <section id="authGate" class="auth-gate" aria-labelledby="authTitle">
+    <div class="auth-card">
+      <img src="upathway-logo.png" alt="UPathway" class="auth-logo">
+      <span class="auth-eyebrow">من الإمكانات إلى الإنجاز</span>
+      <h1 id="authTitle">مرحبًا بك في UPathway</h1>
+      <p id="authSubtitle">أنشئ حسابًا للبدء في اكتشاف الفرص وبناء مسارك.</p>
+      <div class="auth-tabs"><button type="button" id="showRegister" class="selected">إنشاء حساب</button><button type="button" id="showLogin">تسجيل الدخول</button></div>
+      <form id="authForm" class="auth-form">
+        <label id="authNameWrap"><span>الاسم الكامل</span><input id="authName" name="name" autocomplete="name" maxlength="80" required></label>
+        <label><span>البريد الإلكتروني</span><input id="authEmail" name="email" type="email" autocomplete="email" required></label>
+        <label><span>كلمة المرور</span><input id="authPassword" name="password" type="password" autocomplete="new-password" minlength="8" required></label>
+        <label id="authConfirmWrap"><span>تأكيد كلمة المرور</span><input id="authConfirm" name="confirm" type="password" autocomplete="new-password" minlength="8" required></label>
+        <button class="btn btn-primary auth-submit" id="authSubmit" type="submit">إنشاء حساب والبدء</button>
+        <p id="authMessage" class="auth-message" role="alert"></p>
+      </form>
+      <p class="auth-footnote">هذه نسخة أولية تحفظ بيانات الحساب على هذا الجهاز والمتصفح فقط.</p>
+    </div>
+  </section>
+  <div class="app-shell" id="appShell">
+    <aside class="sidebar" id="sidebar">
+      <a class="brand" href="#" data-page="home" aria-label="UPathway Home"><img class="brand-logo" src="upathway-logo.png" alt="UPathway — Discover Opportunities. Shape Your Future."></a>
+      <div class="side-label" data-i18n="workspace">مساحة الطالب</div>
+      <nav id="mainNav">
+        <button class="nav-link active" data-page="home"><span>⌂</span><b data-i18n="home">الرئيسية</b></button>
+        <button class="nav-link" data-page="dashboard"><span>▦</span><b data-i18n="dashboard">لوحة التحكم</b></button>
+        <button class="nav-link" data-page="profile"><span>◉</span><b data-i18n="profile">ملفي الشخصي</b></button>
+        <button class="nav-link" data-page="opportunities"><span>◇</span><b data-i18n="opportunities">استكشاف الفرص</b></button>
+        <button class="nav-link" data-page="matcher"><span>✧</span><b data-i18n="matcher">مطابقة الفرص</b></button>
+        <button class="nav-link" data-page="readiness"><span>✓</span><b data-i18n="readiness">تقييم الجاهزية</b></button>
+        <button class="nav-link" data-page="recommended"><span>⌁</span><b data-i18n="recommended">مساري المقترح</b></button>
+        <button class="nav-link" data-page="personal"><span>↗</span><b data-i18n="personal">مساري الشخصي</b></button>
+        <button class="nav-link" data-page="achievements"><span>★</span><b data-i18n="achievements">إنجازاتي</b></button>
+        <button class="nav-link" data-page="insights"><span>◎</span><b>الميول وخريطة المهارات</b></button>
+        <button class="nav-link" data-page="future"><span>↗</span><b>محاكي المستقبل والأهداف</b></button>
+        <button class="nav-link" data-page="activity"><span>◷</span><b>التقديم والتنبيهات</b></button>
+        <button class="nav-link" data-page="academic"><span>⌘</span><b>المركز الأكاديمي</b></button>
+        <button class="nav-link" data-page="community"><span>♧</span><b>المجتمع والمشاريع</b></button>
+        <button class="nav-link" data-page="portfolio"><span>▤</span><b>ملفي المهني الذكي</b></button>
+      </nav>
+      <div class="sidebar-bottom"><span class="status-dot"></span><span data-i18n="prototype">نسخة تجريبية محلية</span></div>
+    </aside>
+    <main class="main-area">
+      <header class="topbar">
+        <button class="mobile-menu" id="mobileMenu" aria-label="Menu">☰</button>
+        <div class="crumb"><span>UPathway</span><i>/</i><b id="pageTitle">الرئيسية</b></div>
+        <div class="top-actions"><span class="local-badge">● <span data-i18n="savedLocally">حفظ محلي</span></span><button class="lang-btn" id="langToggle">EN</button></div>
+      </header>
+      <div class="content" id="appContent">
+        <section class="page active" id="page-home">
+          <div class="hero">
+            <div class="hero-copy"><span class="eyebrow" data-i18n="heroEyebrow">من الإمكانات إلى الإنجاز</span>
+              <h1 data-i18n="heroTitle">اكتشف الفرص،<br>وارسم مسارك القادم.</h1>
+              <p data-i18n="heroText">منصة تساعدك على فهم نقاط قوتك، واكتشاف الفرص المناسبة، وتحويل طموحاتك إلى خطوات واضحة.</p>
+              <div class="hero-actions"><button class="btn btn-gold" data-go="profile" data-i18n="completeProfile">أكمل ملفك الشخصي</button><button class="btn btn-outline" data-go="opportunities" data-i18n="explore">استكشف الفرص</button></div>
+            </div>
+            <div class="hero-visual"><div class="orbit orbit-one"></div><div class="orbit orbit-two"></div><div class="hero-core">U<span>✦</span></div><div class="float-card fc-one">✧ <span data-i18n="discover">اكتشاف</span></div><div class="float-card fc-two">↗ <span data-i18n="growth">تطوّر</span></div><div class="float-card fc-three">★ <span data-i18n="achieve">إنجاز</span></div></div>
+          </div>
+          <div class="section-heading"><div><span class="eyebrow" data-i18n="platformAtGlance">نظرة سريعة</span><h2 data-i18n="startJourney">ابدأ رحلتك</h2></div></div>
+          <div class="feature-grid">
+            <article class="feature-card" data-go="opportunities"><span class="feature-icon">◇</span><h3 data-i18n="discoverOpp">اكتشف الفرص</h3><p data-i18n="discoverOppText">تصفّح فرصًا تعليمية وتنافسية مصنّفة بوضوح.</p><b>01　↗</b></article>
+            <article class="feature-card" data-go="matcher"><span class="feature-icon">✧</span><h3 data-i18n="smartMatch">مطابقة ذكية</h3><p data-i18n="smartMatchText">قارن متطلبات الفرص بملفك ومهاراتك.</p><b>02　↗</b></article>
+            <article class="feature-card" data-go="recommended"><span class="feature-icon">⌁</span><h3 data-i18n="buildPath">ابنِ مسارك</h3><p data-i18n="buildPathText">حوّل أهدافك إلى مراحل قابلة للمتابعة.</p><b>03　↗</b></article>
+          </div>
+          <div class="notice"><span>ⓘ</span><p data-i18n="demoNotice">تنبيه: الفرص المعروضة حاليًا بيانات توضيحية للتجربة وليست إعلانات رسمية أو فرصًا مفتوحة للتسجيل.</p></div>
+        </section>
+
+        <section class="page" id="page-dashboard">
+          <div class="page-heading"><div><span class="eyebrow" data-i18n="overview">نظرة عامة</span><h1 data-i18n="dashboard">لوحة التحكم</h1><p data-i18n="dashboardSub">ملخص رحلتك التعليمية في مكان واحد.</p></div><button class="btn btn-primary" data-go="profile" data-i18n="editProfile">تحديث الملف</button></div>
+          <div class="welcome-panel"><div><span data-i18n="welcome">مرحبًا بعودتك</span><h2 id="dashName">طالب UPathway</h2><p data-i18n="welcomeSub">كل خطوة صغيرة تقرّبك من هدفك.</p></div><div class="welcome-symbol">U<span>✦</span></div></div>
+          <div class="stats-grid" id="dashStats"></div>
+          <div class="two-col"><div class="panel"><div class="panel-head"><h3 data-i18n="nextSteps">خطواتك القادمة</h3><button class="text-btn" data-go="recommended" data-i18n="viewPath">عرض المسار</button></div><div id="dashNext" class="stack-list"></div></div><div class="panel"><div class="panel-head"><h3 data-i18n="profileSnapshot">ملخص الملف</h3><button class="text-btn" data-go="profile" data-i18n="edit">تعديل</button></div><div id="dashProfile"></div></div></div>
+        </section>
+
+        <section class="page" id="page-profile">
+          <div class="page-heading"><div><span class="eyebrow" data-i18n="yourFoundation">نقطة البداية</span><h1 data-i18n="studentProfile">الملف الشخصي</h1><p data-i18n="profileSub">أخبرنا عن اهتماماتك ومهاراتك لنقدم لك توصيات أوضح.</p></div></div>
+          <form id="profileForm" class="panel form-panel">
+            <h3 data-i18n="personalInfo">المعلومات الشخصية</h3><div class="form-grid">
+              <label><span data-i18n="fullName">الاسم الكامل</span><input name="name" required maxlength="80" placeholder="الاسم"></label>
+              <label><span data-i18n="age">العمر</span><input name="age" type="number" min="10" max="25" required></label>
+              <label><span data-i18n="gender">الجنس</span><select name="gender"><option value="unspecified" data-i18n="preferNot">أفضل عدم التحديد</option><option value="female" data-i18n="female">أنثى</option><option value="male" data-i18n="male">ذكر</option></select></label>
+              <label><span data-i18n="city">المدينة</span><input name="city" maxlength="60"></label>
+              <label><span data-i18n="grade">الصف الدراسي</span><select name="grade"><option value="">—</option><option>الأول متوسط</option><option>الثاني متوسط</option><option>الثالث متوسط</option><option>الأول ثانوي</option><option>الثاني ثانوي</option><option>الثالث ثانوي</option><option>Other</option></select></label>
+              <label><span data-i18n="goal">الهدف الأكاديمي</span><input name="goal" maxlength="160" placeholder="مثال: دراسة الذكاء الاصطناعي"></label>
+            </div>
+            <h3 data-i18n="interestsSkills">الاهتمامات والمهارات</h3>
+            <label><span data-i18n="interests">مجالات الاهتمام (افصل بينها بفاصلة)</span><input name="interests" placeholder="الذكاء الاصطناعي، البحث العلمي، الروبوت"></label>
+            <label><span data-i18n="skills">المهارات الحالية (افصل بينها بفاصلة)</span><input name="skills" placeholder="Python، القيادة، العرض"></label>
+            <label><span data-i18n="specialties">مجالات التخصص</span><input name="specialties" placeholder="علوم الحاسب، الأحياء"></label>
+            <div class="form-actions"><button class="btn btn-primary" type="submit" data-i18n="saveProfile">حفظ الملف الشخصي</button><span id="profileSaved" class="inline-status"></span></div>
+          </form>
+        </section>
+
+        <section class="page" id="page-opportunities">
+          <div class="page-heading"><div><span class="eyebrow" data-i18n="exploreLearn">استكشف وتعلّم</span><h1 data-i18n="opportunities">استكشاف الفرص</h1><p data-i18n="oppsSub">ابحث عن برامج ومسابقات تناسب اهتماماتك.</p></div><span class="demo-pill">تصنيف الفرص حسب النوع والجهة</span></div>
+          <div class="filter-bar"><input id="oppSearch" type="search" placeholder="ابحث عن فرصة..." data-placeholder="searchOpp"><select id="filterType" aria-label="نوع الفرصة"><option value="">كل أنواع الفرص</option><option value="summer">فرص صيفية</option><option value="complementary">فرص تكميلية</option><option value="hackathon">هاكثونات</option><option value="competition">مسابقات</option><option value="conference">مؤتمرات</option><option value="exam">اختبارات</option></select><select id="filterCategory"><option value="" data-i18n="allCategories">كل الجهات والمجالات</option></select><select id="filterGrade"><option value="" data-i18n="allGrades">كل الصفوف</option><option>الثالث متوسط</option><option>الأول ثانوي</option><option>الثاني ثانوي</option><option>الثالث ثانوي</option></select><select id="filterGender"><option value="" data-i18n="allGenders">كل الفئات</option><option value="female">أنثى</option><option value="male">ذكر</option><option value="all">الجميع</option></select><select id="sortOpp"><option value="match" data-i18n="sortMatch">الأقرب لملفي</option><option value="name" data-i18n="sortName">الاسم</option><option value="deadline" data-i18n="sortDeadline">الموعد</option></select></div>
+          <div class="result-line"><span id="oppCount"></span><span>لا تُعرض الفرص كإعلانات رسمية إلا بعد التحقق من مصدرها</span></div><div id="opportunityGrid" class="opportunity-grid"></div>
+        </section>
+
+        <section class="page" id="page-matcher">
+          <div class="page-heading"><div><span class="eyebrow" data-i18n="profileBased">بناءً على ملفك</span><h1 data-i18n="matcher">مطابقة الفرص</h1><p data-i18n="matcherSub">تقدير توافق ملفك مع متطلبات الفرص التوضيحية.</p></div><button class="btn btn-primary" id="runMatch" data-i18n="refreshMatch">إعادة حساب المطابقة</button></div>
+          <div class="notice"><span>ⓘ</span><p data-i18n="matchLimit">النسبة مؤشر توافق تقريبي وليست احتمال قبول أو ضمانًا للأهلية.</p></div><div id="matchResults" class="stack-list"></div>
+        </section>
+
+        <section class="page" id="page-readiness">
+          <div class="page-heading"><div><span class="eyebrow" data-i18n="prepare">استعد للخطوة التالية</span><h1 data-i18n="readiness">تقييم الجاهزية</h1><p data-i18n="readinessSub">اختر فرصة لمعرفة ما لديك وما تحتاج إلى تطويره.</p></div></div>
+          <div class="panel assessment-panel"><label><span data-i18n="chooseOpp">اختر الفرصة</span><select id="assessmentOpp"></select></label><button class="btn btn-primary" id="assessBtn" data-i18n="assess">قيّم جاهزيتي</button></div><div id="assessmentResult"></div>
+        </section>
+
+        <section class="page" id="page-recommended">
+          <div class="page-heading"><div><span class="eyebrow" data-i18n="guidedRoute">مسار مبني على بياناتك</span><h1 data-i18n="recommended">مساري المقترح</h1><p data-i18n="recommendedSub">اقتراح آلي قائم على قواعد واضحة، وليس ذكاءً اصطناعيًا متصلًا.</p></div><button class="btn btn-primary" id="generatePath" data-i18n="generate">إنشاء / تحديث المسار المقترح</button></div>
+          <div class="notice"><span>✧</span><p data-i18n="ruleBased">يستخدم النموذج الاهتمامات والمهارات والعمر والصف لاختيار خطوات أولية. راجع تفاصيل كل فرصة قبل اتخاذ القرار.</p></div><div id="recommendedPath" class="timeline"></div>
+        </section>
+
+        <section class="page" id="page-personal">
+          <div class="page-heading"><div><span class="eyebrow" data-i18n="yourChoice">اختياراتك أنت</span><h1 data-i18n="personal">مساري الشخصي</h1><p data-i18n="personalSub">مسار مستقل تتحكم فيه بالكامل، ولا يتغير عند تحديث المسار المقترح.</p></div><button class="btn btn-primary" id="addPersonalStage" data-i18n="addStage">إضافة مرحلة</button></div>
+          <div class="compare-strip"><span data-i18n="independentPath">مسارك الشخصي مستقل عن المسار المقترح.</span><button class="text-btn" id="comparePaths" data-i18n="compare">مقارنة المسارين</button></div><div id="personalPath" class="timeline"></div><div id="pathComparison"></div>
+        </section>
+
+        <section class="page" id="page-achievements">
+          <div class="page-heading"><div><span class="eyebrow" data-i18n="yourProgress">وثّق رحلتك</span><h1 data-i18n="achievements">إنجازاتي</h1><p data-i18n="achievementsSub">اجمع شهاداتك ومشاركاتك ومشاريعك في ملف واحد.</p></div><button class="btn btn-primary" id="addAchievement" data-i18n="addAchievement">إضافة إنجاز</button></div>
+          <div class="stats-grid compact" id="achievementStats"></div><div id="achievementList" class="achievement-grid"></div>
+        </section>
+
+        <section class="page" id="page-insights">
+          <div class="page-heading"><div><span class="eyebrow">اكتشف نفسك وطوّر قدراتك</span><h1>الميول وخريطة المهارات</h1><p>اختبار استكشافي يساعدك على فهم اهتماماتك، وليس اختبارًا نفسيًا أو تشخيصًا مهنيًا.</p></div></div>
+          <div class="panel"><div class="panel-head"><h3>اختبار الميول – Interest Assessment</h3><span class="tag">12 سؤالًا</span></div><p class="muted-text">قيّمي مدى اهتمامك بكل نشاط من 1 (لا أهتم) إلى 5 (أهتم جدًا).</p><div id="interestQuestions" class="question-grid"></div><button class="btn btn-primary" id="submitInterests">تحليل ميولي</button><div id="interestResult"></div></div>
+          <div class="panel section-gap"><div class="panel-head"><h3>خريطة المهارات – Skills Map</h3><span class="tag">تحديث مستمر</span></div><p class="muted-text">تظهر مهاراتك المسجلة، ويمكنك تحديد مستواك وما تريد تطويره.</p><div id="skillsMap" class="skills-map"></div><form id="skillAddForm" class="inline-form"><input name="skill" placeholder="اسم مهارة جديدة" required><select name="level"><option value="1">مبتدئ</option><option value="2">أساسي</option><option value="3">متوسط</option><option value="4">متقدم</option><option value="5">متمكن</option></select><button class="btn btn-primary" type="submit">إضافة مهارة</button></form><label class="wide-label">مهارات أحتاج إلى تطويرها<input id="skillsToDevelop" placeholder="مثال: تحليل البيانات، التحدث أمام الجمهور"></label><button class="btn btn-soft" id="saveSkills">حفظ خريطة المهارات</button></div>
+          <div class="panel section-gap"><div class="panel-head"><h3>تحليل فجوة الفرص – Opportunity Gap Analysis</h3></div><label>اختاري فرصة لتحليل متطلباتها<select id="gapOpportunity"></select></label><div id="gapResult"></div></div>
+        </section>
+
+        <section class="page" id="page-future">
+          <div class="page-heading"><div><span class="eyebrow">من الهدف إلى الخطوة القادمة</span><h1>محاكي المستقبل – Future Simulator</h1><p>اختاري هدفًا وشاهدي تصورًا إرشاديًا للمراحل والمهارات والفرص المرتبطة به.</p></div></div>
+          <div class="panel"><form id="futureForm" class="form-grid"><label><span>هدفي المستقبلي</span><input name="goal" placeholder="مثال: دراسة الذكاء الاصطناعي" required></label><label><span>المجال</span><select name="field"><option>الذكاء الاصطناعي</option><option>الطب والعلوم الحيوية</option><option>الهندسة والروبوتات</option><option>الأمن السيبراني</option><option>الطاقة والاستدامة</option><option>ريادة الأعمال</option><option>البحث العلمي</option></select></label><button class="btn btn-primary" type="submit">إنشاء محاكاة المسار</button></form><div id="futureResult"></div></div>
+          <div class="panel section-gap"><div class="panel-head"><h3>محرك تحقيق الأهداف – Goal Achievement Engine</h3><span id="goalPoints" class="tag">0 نقطة</span></div><form id="goalForm" class="inline-form"><input name="goalTask" placeholder="أضيفي خطوة صغيرة لهدفك" required><button class="btn btn-primary" type="submit">إضافة خطوة</button></form><div id="goalTasks" class="stack-list"></div></div>
+          <div class="panel section-gap"><div class="panel-head"><h3>المسارات البديلة – Alternative Pathways</h3></div><p class="muted-text">إذا لم تتوفر فرصة معينة، يمكنك استكشاف خيارات أخرى تنمّي المهارات نفسها.</p><div id="alternativePaths" class="stack-list"></div></div>
+        </section>
+
+        <section class="page" id="page-activity">
+          <div class="page-heading"><div><span class="eyebrow">تابع خطواتك القادمة</span><h1>التقديم والتنبيهات</h1><p>تابع دورة الفرصة من الاكتشاف والاستعداد إلى التقديم وتوثيق النتيجة.</p></div></div>
+          <div class="panel"><div class="panel-head"><h3>متتبع التقديم – Application Tracker</h3><button class="btn btn-soft" id="addApplication">إضافة فرصة محفوظة</button></div><div id="applicationList" class="stack-list"></div></div>
+          <div class="panel section-gap"><div class="panel-head"><h3>رحلة الفرصة – Opportunity Lifecycle</h3></div><div class="lifecycle-steps"><span>اكتشاف</span><span>استعداد</span><span>تقديم</span><span>نتيجة</span><span>توثيق</span></div><p class="muted-text">حدّثي حالة كل فرصة من متتبع التقديم. هذه المتابعة محلية على جهازك.</p></div>
+          <div class="panel section-gap"><div class="panel-head"><h3>تنبيهات الفرص – Opportunity Alerts</h3></div><p class="muted-text">تنبيهات داخلية مبنية على الفرص التي حفظتِها وملفك، وليست إشعارات فورية من الجهات.</p><div id="opportunityAlerts" class="stack-list"></div></div>
+        </section>
+
+        <section class="page" id="page-academic">
+          <div class="page-heading"><div><span class="eyebrow">اكتشاف وتطوير أكاديمي</span><h1>المركز الأكاديمي</h1><p>مساحات منظمة للبحث والمسابقات والمنح والجامعات وتطوير المهارات.</p></div></div>
+          <div class="feature-grid academic-grid">
+            <article class="feature-card"><span class="feature-icon">⌕</span><h3>Research Hub</h3><p>تنظيم أفكار البحث العلمي، وأسئلة البحث، وخطوات العثور على مشرف أو مصدر موثوق.</p><span class="tag">مساحة تخطيط</span></article>
+            <article class="feature-card"><span class="feature-icon">🏆</span><h3>Competition Tracker</h3><p>قائمة المسابقات التي تهمك مع ملاحظات المتطلبات ومواعيدها التي تضيفينها بنفسك.</p><span class="tag">متابعة يدوية</span></article>
+            <article class="feature-card"><span class="feature-icon">✧</span><h3>Scholarship Finder</h3><p>مساحة لحفظ المنح والفرص الجامعية ومقارنة شروطها من صفحات الجهات الرسمية.</p><span class="tag">استكشاف</span></article>
+            <article class="feature-card"><span class="feature-icon">⌂</span><h3>University Explorer</h3><p>مقارنة الجامعات والتخصصات ومتطلبات القبول وتدوين الأسئلة المهمة.</p><span class="tag">استكشاف</span></article>
+            <article class="feature-card"><span class="feature-icon">✦</span><h3>Skills Academy</h3><p>خطة تعلم شخصية للمهارات التي حددتها في خريطة المهارات.</p><span class="tag">تطوير ذاتي</span></article>
+          </div>
+          <div class="panel section-gap"><h3>مساحة تخطيط أكاديمي</h3><form id="academicNoteForm" class="form-grid"><label><span>نوع المساحة</span><select name="type"><option>فكرة بحث</option><option>مسابقة</option><option>منحة</option><option>جامعة أو تخصص</option><option>مهارة للتعلم</option></select></label><label><span>العنوان</span><input name="title" required></label><label class="full-span"><span>ملاحظات أو رابط رسمي</span><input name="notes" placeholder="أضيفي رابط الجهة الرسمي أو ملاحظاتك"></label><button class="btn btn-primary" type="submit">حفظ في مساحتي</button></form><div id="academicNotes" class="stack-list"></div></div>
+        </section>
+
+        <section class="page" id="page-community">
+          <div class="page-heading"><div><span class="eyebrow">تعاون وابتكار</span><h1>المجتمع والمشاريع</h1><p>مساحات أولية لتنظيم الاهتمامات والفرق وعرض المشاريع.</p></div></div>
+          <div class="feature-grid"><article class="feature-card"><span class="feature-icon">◎</span><h3>Mentor Connect</h3><p>سجلي المجال الذي ترغبين بالحصول على إرشاد فيه، دون مشاركة بيانات تواصل شخصية هنا.</p></article><article class="feature-card"><span class="feature-icon">♧</span><h3>Student Community</h3><p>مساحة اهتمام مشتركة لتحديد الموضوعات التي تودين مناقشتها مستقبلًا ضمن بيئة آمنة.</p></article><article class="feature-card"><span class="feature-icon">⌘</span><h3>Team Finder</h3><p>حددي المهارات والمجالات التي تبحثين عن زملاء لها في مشروع أو هاكاثون.</p></article><article class="feature-card"><span class="feature-icon">✧</span><h3>Project Showcase</h3><p>أضيفي مشاريعك وأهدافها ومهاراتها لعرضها في ملفك.</p></article></div>
+          <div class="panel section-gap"><h3>اهتمامات التعاون والإرشاد</h3><form id="communityForm" class="form-grid"><label><span>المجال</span><input name="field" placeholder="مثال: روبوتات، بحث علمي" required></label><label><span>نوع الاهتمام</span><select name="kind"><option>أبحث عن فريق</option><option>أحتاج إرشادًا أكاديميًا</option><option>أرغب في مجتمع اهتمام</option></select></label><label class="full-span"><span>وصف مختصر</span><textarea name="description" rows="2" placeholder="اكتبي ما الذي تعملين عليه أو تريدين تعلمه"></textarea></label><button class="btn btn-primary" type="submit">حفظ الاهتمام</button></form><div id="communityItems" class="stack-list"></div></div>
+          <div class="panel section-gap"><h3>معرض المشاريع – Project Showcase</h3><form id="projectForm" class="form-grid"><label><span>اسم المشروع</span><input name="title" required></label><label><span>المجال</span><input name="field" required></label><label class="full-span"><span>وصف المشروع</span><textarea name="description" rows="2"></textarea></label><button class="btn btn-primary" type="submit">إضافة المشروع</button></form><div id="projectList" class="achievement-grid"></div></div>
+        </section>
+
+        <section class="page" id="page-portfolio">
+          <div class="page-heading"><div><span class="eyebrow">ملفك في مكان واحد</span><h1>الملف المهني الذكي – Smart Portfolio</h1><p>اجمعي بيانات ملفك وإنجازاتك ومشاريعك في ملف قابل للتصدير.</p></div><button class="btn btn-primary" id="exportPortfolio">تصدير ملف JSON</button></div>
+          <div class="notice"><span>ⓘ</span><p>يمكن استخدام البيانات لتحديث LinkedIn يدويًا. لا يوجد ربط تلقائي أو مزامنة مباشرة مع LinkedIn في هذه النسخة.</p></div><div id="portfolioPreview" class="panel"></div>
+        </section>
+      </div>
+      <footer><span>UPathway © 2026</span><span data-i18n="footer">نسخة أولية تعليمية — لا تمثل جهة رسمية.</span></footer>
+    </main>
+  </div>
+  <dialog id="detailDialog" class="modal"><form method="dialog"><button class="modal-close" aria-label="Close">×</button></form><div id="detailContent"></div></dialog>
+  <dialog id="stageDialog" class="modal"><form id="stageForm"><button type="button" class="modal-close" data-close="stageDialog">×</button><h2 data-i18n="newStage">مرحلة جديدة</h2><label><span data-i18n="stageTitle">عنوان المرحلة</span><input name="title" required></label><label><span data-i18n="description">الوصف</span><textarea name="description" rows="3"></textarea></label><label><span data-i18n="period">الفترة المقترحة</span><input name="period" placeholder="مثال: خلال شهرين"></label><label><span data-i18n="notes">ملاحظاتك</span><textarea name="notes" rows="2"></textarea></label><button class="btn btn-primary" type="submit" data-i18n="save">حفظ</button></form></dialog>
+  <dialog id="achievementDialog" class="modal"><form id="achievementForm"><button type="button" class="modal-close" data-close="achievementDialog">×</button><h2 data-i18n="achievementDetails">تفاصيل الإنجاز</h2><input type="hidden" name="id"><label><span data-i18n="title">العنوان</span><input name="title" required></label><label><span data-i18n="category">التصنيف</span><select name="category"><option>شهادة</option><option>مسابقة</option><option>بحث</option><option>برنامج تدريبي</option><option>تطوع</option><option>مهارة</option><option>Other</option></select></label><label><span data-i18n="date">التاريخ</span><input name="date" type="date"></label><label><span data-i18n="issuer">الجهة المانحة</span><input name="issuer"></label><label><span data-i18n="description">الوصف</span><textarea name="description" rows="3"></textarea></label><label><span data-i18n="documentLink">رابط المستند (اختياري)</span><input name="link" type="url" placeholder="https://..."></label><button class="btn btn-primary" type="submit" data-i18n="save">حفظ</button></form></dialog>
+  <div id="toast" class="toast" role="status"></div>
+  <script src="script.js"></script>
+</body></html>
